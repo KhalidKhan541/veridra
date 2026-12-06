@@ -18,6 +18,10 @@
 # production
 /build
 
+# local Veridra data store
+/.veridra/
+/veridra.data/
+
 # misc
 .DS_Store
 *.pem
